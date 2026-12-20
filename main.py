@@ -1,10 +1,11 @@
-"""Writes a single toddler vegetable-negotiation line to /output/entry.txt."""
+"""Writes a single toddler bedtime-negotiation line to /output/entry.txt."""
 
 import os
 
-LINE = "You said 'three more bites,' so I took three bites of one pea. You're welcome."
+LINE = "I closed one eye. That's half bedtime, and I'll do the other half after breakfast."
 
 output_dir = os.environ.get("TODDLER_OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
-with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as output_file:
-    output_file.write(LINE + "\n")
+
+with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as entry_file:
+    entry_file.write(LINE + "\n")
